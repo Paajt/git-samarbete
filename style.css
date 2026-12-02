@@ -1,12 +1,39 @@
+html, body {
+  padding: 0;
+  margin: 0;
+}
+
 body {
   background-color: aliceblue;
   color: black;
   font-family: Arial, sans-serif;
   text-align: center;
-  margin-top: 20rem;
 }
 button {
   padding: 10px 20px;
   font-size: 16px;
   cursor: pointer;
+}
+
+.page-header {
+  background-color: lightblue;
+  padding: 1em 0em;
+}
+
+.page-title {
+  font-family: monospace;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav-list li a {
+  text-decoration: none;
+  color: black;
 }
